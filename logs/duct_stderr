@@ -1,0 +1,45 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:26:59,321 [    INFO] Validating 16 files
+2026-12-13 06:27:12,810 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:27:14,355 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:27:15,020 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:27:15,367 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:27:16,126 [    INFO] [1/16] sub-TTFM8/sub-TTFM8_ses-extinction_ecephys.nwb: OK
+2026-12-13 06:27:16,122 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:27:16,222 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:27:16,362 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:27:17,143 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:27:17,877 [    INFO] [2/16] sub-TTFM11/sub-TTFM11_ses-extinction_ecephys.nwb: OK
+2026-12-13 06:27:18,077 [    INFO] [3/16] sub-TTFM2/sub-TTFM2_ses-extinction_ecephys.nwb: OK
+2026-12-13 06:27:18,159 [    INFO] [4/16] sub-TTFM8/sub-TTFM8_ses-baseline_ecephys.nwb: OK
+2026-12-13 06:27:19,109 [    INFO] [5/16] sub-TTFM7/sub-TTFM7_ses-extinction_ecephys.nwb: OK
+2026-12-13 06:27:19,110 [    INFO] [6/16] sub-TTFM11/sub-TTFM11_ses-baseline_ecephys.nwb: OK
+2026-12-13 06:27:19,947 [    INFO] [7/16] sub-TTFM2/sub-TTFM2_ses-baseline_ecephys.nwb: OK
+2026-12-13 06:27:20,682 [    INFO] [8/16] sub-TTFM7/sub-TTFM7_ses-baseline_ecephys.nwb: OK
+2026-12-13 06:27:23,191 [    INFO] [9/16] sub-TTFM10/sub-TTFM10_ses-baseline_ecephys.nwb: OK
+2026-12-13 06:27:25,204 [    INFO] [10/16] sub-TTFM10/sub-TTFM10_ses-extinction_ecephys.nwb: OK
+2026-12-13 06:27:26,076 [    INFO] [11/16] sub-TTFM1/sub-TTFM1_ses-extinction_ecephys.nwb: OK
+2026-12-13 06:27:26,640 [    INFO] [12/16] sub-TTFM1/sub-TTFM1_ses-baseline_ecephys.nwb: OK
+2026-12-13 06:27:27,262 [    INFO] [13/16] sub-TTFM9/sub-TTFM9_ses-extinction_ecephys.nwb: OK
+2026-12-13 06:27:27,541 [    INFO] [14/16] sub-TTFM7-2/sub-TTFM7-2_ses-baseline_ecephys.nwb: OK
+2026-12-13 06:27:27,874 [    INFO] [15/16] sub-TTFM9/sub-TTFM9_ses-baseline_ecephys.nwb: OK
+2026-12-13 06:27:28,051 [    INFO] [16/16] sub-TTFM7-2/sub-TTFM7-2_ses-extinction_ecephys.nwb: OK
+2026-12-13 06:27:29,350 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 16
+By severity:
+  INFO: 16
+By validator:
+  dandi: 16
+By standard:
+  DANDI-LAYOUT: 16
+2026-12-13 06:27:29,350 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.26.56Z-4190.log
+2026-12-13 06:27:30,250 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.27.30Z-9520.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
